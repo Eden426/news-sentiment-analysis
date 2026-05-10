@@ -1,0 +1,10 @@
+pandas
+numpy
+matplotlib
+scikit-learn
+jupyter
+ipykernel
+pytest
+textblob
+yfinance
+pynance
